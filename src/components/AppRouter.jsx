@@ -8,6 +8,7 @@ import Contenedor from "./Contenedor";
 import Login from "../pages/Login.jsx";
 import ProtectedRoute from "./ProtectedRoute.jsx";
 import FormControlado from "./FormularioControladoAnimal.jsx";
+import FormularioDiscos from "./FormularioDiscos.jsx";
 
 /**
  *Componente que definde toda la navegación de toda la app.
@@ -22,6 +23,7 @@ function AppRouter() {
         <Route path="/inicio" element={<Navigate to="/" />} />
         <Route path="/catalogo" element={<Catalogo />} />
         <Route path="/fichas" element={<Fichas />} />
+        <Route path="/formDiscos" element={<FormularioDiscos />} />
         {/**Envolvemos la ruta admin con protectedRoute, es nuestro children */}
         <Route
           path="/admin"

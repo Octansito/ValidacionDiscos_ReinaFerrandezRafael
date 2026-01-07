@@ -184,6 +184,13 @@ function NavigationBar() {
         >
           Admin
         </NavLink>
+        <NavLink
+          className="text-white text-[20px] lg:text-[22px] font-semibold hover:underline rounded-lg
+            focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-[var(--colorprimary)]"
+          to="/formDiscos"
+        >
+          Formulario Discos
+        </NavLink>
       </nav>
 
       {/* DESPLEGABLE: SOLO MÓVIL (<md) */}
@@ -230,6 +237,15 @@ function NavigationBar() {
               className="rounded-lg focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-[var(--colorprimary)]"
             >
               Iniciar sesión
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to="/formDiscos"
+              onClick={() => setOpen(false)}
+              className="rounded-lg focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-[var(--colorprimary)]"
+            >
+              Formulario
             </NavLink>
           </li>
         </ul>
